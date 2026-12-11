@@ -65,6 +65,8 @@
     }
     var cab = d.tipo + " · " + d.apelido + (d.matricula ? " · " + d.matricula : "") + " · emitido em " + d.data +
               (d0.nome_anterior ? " pela operadora virtual de Nova Friburgo, atual " + (w.FAOL_EMPRESA_NOME || "AVS · Auto Viação Serrana") : "");
+    // (11/12, D4) numero HAB-AAAA-MMMM-CC-V: o site mostra o codigo de verificacao para conferir com o impresso junto do QR
+    if (d.verificacao) { cab += " · código de verificação " + d.verificacao + " (confira com o do documento)"; }
     var linhas = [], ligado = VINCULO.indexOf(d.tipo) >= 0 && d.situacao;
     if (d.substituido) {
       linhas.push("Esta via foi substituída em " + d.substituido + ".");
