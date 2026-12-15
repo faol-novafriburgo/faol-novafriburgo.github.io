@@ -102,7 +102,7 @@
   });
 
   var passos = [
-    ["1", "Tenha o OMSI 2 original", "Adquirido na Steam. O openOMSI, que usamos para operar, é gratuito."],
+    ["1", "Tenha o OMSI 2 (jogo original)", "O openOMSI, que usamos para operar, é gratuito."],
     ["2", "Entre na Central da AVS", "Nosso atendimento no Discord recebe você na recepção."],
     ["3", "Envie sua candidatura", "Formulário rápido, analisado pelo setor de Recursos Humanos."],
     ["4", "Faça o treinamento", "Uma viagem acompanhada para conhecer a operação."],
@@ -113,7 +113,7 @@
   });
 
   var faq = [
-    ["Preciso pagar alguma coisa?", "Não. A participação na AVS é gratuita. É necessário apenas ter o OMSI 2 original na Steam."],
+    ["Preciso pagar alguma coisa?", "Não. A participação na AVS é gratuita. É necessário apenas ter o OMSI 2 (jogo original)."],
     ["Preciso baixar o mapa?", "Não. Na primeira entrada o próprio servidor envia a cidade e a frota. Pode levar alguns minutos; nas próximas é imediato."],
     ["Como recebo o endereço do servidor?", "Pela Central da AVS, no momento em que você assume sua escala."],
     ["Posso transmitir ao vivo?", "Sim. Motoristas que transmitem a operação podem se cadastrar como criadores AVS no Discord; as transmissões em destaque aparecem aqui no site, em Ao vivo na AVS."],
