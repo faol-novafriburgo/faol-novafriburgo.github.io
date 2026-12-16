@@ -1,5 +1,5 @@
 /* gerado pela Central AVS - documentos e situacao atual do vinculo (sem dados pessoais) */
-window.FAOL_DOCUMENTOS_CONFERIDO = "15/12/2026 21:41";
+window.FAOL_DOCUMENTOS_CONFERIDO = "15/12/2026 22:27";
 window.FAOL_DOCUMENTOS = {
  "FICHA-2026-0001-T66B": {
   "tipo": "Extrato da Ficha Funcional",
@@ -148,5 +148,19 @@ window.FAOL_DOCUMENTOS = {
   ],
   "categoria_doc": "Motorista Júnior",
   "verificacao": "BV3Q"
+ },
+ "FICHA-2026-0003-TN8C": {
+  "tipo": "Extrato da Ficha Funcional",
+  "apelido": "Mesquita",
+  "data": "15/12/2026",
+  "matricula": "AVS-0001",
+  "situacao": "Ativo",
+  "categoria": "Motorista Júnior",
+  "periodos": [
+   [
+    "18/11/2026",
+    null
+   ]
+  ]
  }
 };
