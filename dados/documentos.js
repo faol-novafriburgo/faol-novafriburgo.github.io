@@ -1,5 +1,5 @@
 /* gerado pela Central AVS - documentos e situacao atual do vinculo (sem dados pessoais) */
-window.FAOL_DOCUMENTOS_CONFERIDO = "17/12/2026 18:46";
+window.FAOL_DOCUMENTOS_CONFERIDO = "17/12/2026 19:01";
 window.FAOL_DOCUMENTOS = {
  "FICHA-2026-0001-T66B": {
   "tipo": "Extrato da Ficha Funcional",
@@ -31,7 +31,7 @@ window.FAOL_DOCUMENTOS = {
   "data": "11/12/2026",
   "matricula": "AVS-0001",
   "situacao": "Ativo",
-  "categoria": "Motorista Júnior",
+  "categoria": "Habilitação M, U, E",
   "periodos": [
    [
     "18/11/2026",
@@ -45,7 +45,7 @@ window.FAOL_DOCUMENTOS = {
   "data": "11/12/2026",
   "matricula": "AVS-0001",
   "situacao": "Ativo",
-  "categoria": "Motorista Júnior",
+  "categoria": "Habilitação M, U, E",
   "periodos": [
    [
     "18/11/2026",
@@ -93,7 +93,7 @@ window.FAOL_DOCUMENTOS = {
   "data": "11/12/2026",
   "matricula": "AVS-0001",
   "situacao": "Ativo",
-  "categoria": "Motorista Júnior",
+  "categoria": "Habilitação M, U, E",
   "periodos": [
    [
     "18/11/2026",
@@ -123,7 +123,7 @@ window.FAOL_DOCUMENTOS = {
   "data": "11/12/2026",
   "matricula": "AVS-0001",
   "situacao": "Ativo",
-  "categoria": "Motorista Júnior",
+  "categoria": "Habilitação M, U, E",
   "periodos": [
    [
     "18/11/2026",
@@ -155,7 +155,7 @@ window.FAOL_DOCUMENTOS = {
   "data": "15/12/2026",
   "matricula": "AVS-0001",
   "situacao": "Ativo",
-  "categoria": "Motorista Júnior",
+  "categoria": "Habilitação M, U, E",
   "periodos": [
    [
     "18/11/2026",
@@ -169,7 +169,7 @@ window.FAOL_DOCUMENTOS = {
   "data": "16/12/2026",
   "matricula": "AVS-0001",
   "situacao": "Ativo",
-  "categoria": "Motorista Júnior",
+  "categoria": "Habilitação M, U, E",
   "periodos": [
    [
     "18/11/2026",
@@ -183,7 +183,7 @@ window.FAOL_DOCUMENTOS = {
   "data": "16/12/2026",
   "matricula": "AVS-0001",
   "situacao": "Ativo",
-  "categoria": "Motorista Júnior",
+  "categoria": "Habilitação M, U, E",
   "periodos": [
    [
     "18/11/2026",
