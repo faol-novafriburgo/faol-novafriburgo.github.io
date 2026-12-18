@@ -1,5 +1,5 @@
 /* gerado pela Central AVS - documentos e situacao atual do vinculo (sem dados pessoais) */
-window.FAOL_DOCUMENTOS_CONFERIDO = "17/12/2026 22:02";
+window.FAOL_DOCUMENTOS_CONFERIDO = "17/12/2026 22:48";
 window.FAOL_DOCUMENTOS = {
  "FICHA-2026-0001-T66B": {
   "tipo": "Extrato da Ficha Funcional",
@@ -181,6 +181,34 @@ window.FAOL_DOCUMENTOS = {
   "tipo": "Extrato da Ficha Funcional",
   "apelido": "Mesquita",
   "data": "16/12/2026",
+  "matricula": "AVS-0001",
+  "situacao": "Ativo",
+  "categoria": "Habilitação M, U, E",
+  "periodos": [
+   [
+    "18/11/2026",
+    null
+   ]
+  ]
+ },
+ "FICHA-2026-0006-NP2T": {
+  "tipo": "Extrato da Ficha Funcional",
+  "apelido": "Mesquita",
+  "data": "17/12/2026",
+  "matricula": "AVS-0001",
+  "situacao": "Ativo",
+  "categoria": "Habilitação M, U, E",
+  "periodos": [
+   [
+    "18/11/2026",
+    null
+   ]
+  ]
+ },
+ "FICHA-2026-0006-CVP3": {
+  "tipo": "Extrato da Ficha Funcional",
+  "apelido": "Mesquita",
+  "data": "17/12/2026",
   "matricula": "AVS-0001",
   "situacao": "Ativo",
   "categoria": "Habilitação M, U, E",
