@@ -1,5 +1,5 @@
 /* gerado pela Central AVS - documentos e situacao atual do vinculo (sem dados pessoais) */
-window.FAOL_DOCUMENTOS_CONFERIDO = "23/12/2026 20:35";
+window.FAOL_DOCUMENTOS_CONFERIDO = "23/12/2026 21:35";
 window.FAOL_DOCUMENTOS = {
  "FICHA-2026-0001-T66B": {
   "tipo": "Extrato da Ficha Funcional",
@@ -60,14 +60,6 @@ window.FAOL_DOCUMENTOS = {
   "apelido": "Michael kyller",
   "data": "11/12/2026",
   "matricula": "AVS-0002",
-  "situacao": "Ativo",
-  "categoria": "Motorista Júnior",
-  "periodos": [
-   [
-    "18/11/2026",
-    null
-   ]
-  ],
   "categoria_doc": "Motorista Júnior",
   "substituido": "11/12/2026"
  },
@@ -76,14 +68,6 @@ window.FAOL_DOCUMENTOS = {
   "apelido": "Buffalo Brasil",
   "data": "11/12/2026",
   "matricula": "AVS-0003",
-  "situacao": "Ativo",
-  "categoria": "Motorista Júnior",
-  "periodos": [
-   [
-    "18/11/2026",
-    null
-   ]
-  ],
   "categoria_doc": "Motorista Júnior",
   "substituido": "11/12/2026"
  },
@@ -106,14 +90,6 @@ window.FAOL_DOCUMENTOS = {
   "apelido": "Buffalo Brasil",
   "data": "11/12/2026",
   "matricula": "AVS-0003",
-  "situacao": "Ativo",
-  "categoria": "Motorista Júnior",
-  "periodos": [
-   [
-    "18/11/2026",
-    null
-   ]
-  ],
   "categoria_doc": "Motorista Júnior",
   "verificacao": "LZ5V"
  },
@@ -138,14 +114,6 @@ window.FAOL_DOCUMENTOS = {
   "apelido": "Michael kyller",
   "data": "11/12/2026",
   "matricula": "AVS-0002",
-  "situacao": "Ativo",
-  "categoria": "Motorista Júnior",
-  "periodos": [
-   [
-    "18/11/2026",
-    null
-   ]
-  ],
   "categoria_doc": "Motorista Júnior",
   "verificacao": "BV3Q"
  },
