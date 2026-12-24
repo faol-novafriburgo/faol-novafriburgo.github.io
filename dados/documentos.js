@@ -1,5 +1,5 @@
 /* gerado pela Central AVS - documentos e situacao atual do vinculo (sem dados pessoais) */
-window.FAOL_DOCUMENTOS_CONFERIDO = "23/12/2026 21:35";
+window.FAOL_DOCUMENTOS_CONFERIDO = "23/12/2026 21:44";
 window.FAOL_DOCUMENTOS = {
  "FICHA-2026-0001-T66B": {
   "tipo": "Extrato da Ficha Funcional",
@@ -57,19 +57,11 @@ window.FAOL_DOCUMENTOS = {
  },
  "HAB-2026-0002-B6M3": {
   "tipo": "Carteira de Habilitação",
-  "apelido": "Michael kyller",
-  "data": "11/12/2026",
-  "matricula": "AVS-0002",
-  "categoria_doc": "Motorista Júnior",
-  "substituido": "11/12/2026"
+  "anulado": "23/12/2026"
  },
  "HAB-2026-0003-M22E": {
   "tipo": "Carteira de Habilitação",
-  "apelido": "Buffalo Brasil",
-  "data": "11/12/2026",
-  "matricula": "AVS-0003",
-  "categoria_doc": "Motorista Júnior",
-  "substituido": "11/12/2026"
+  "anulado": "23/12/2026"
  },
  "FICHA-2026-0002-AO4R": {
   "tipo": "Extrato da Ficha Funcional",
@@ -87,11 +79,7 @@ window.FAOL_DOCUMENTOS = {
  },
  "HAB-2026-0003-JR-2": {
   "tipo": "Carteira de Habilitação",
-  "apelido": "Buffalo Brasil",
-  "data": "11/12/2026",
-  "matricula": "AVS-0003",
-  "categoria_doc": "Motorista Júnior",
-  "verificacao": "LZ5V"
+  "anulado": "23/12/2026"
  },
  "HAB-2026-0001-JR-2": {
   "tipo": "Carteira de Habilitação",
@@ -111,11 +99,7 @@ window.FAOL_DOCUMENTOS = {
  },
  "HAB-2026-0002-JR-2": {
   "tipo": "Carteira de Habilitação",
-  "apelido": "Michael kyller",
-  "data": "11/12/2026",
-  "matricula": "AVS-0002",
-  "categoria_doc": "Motorista Júnior",
-  "verificacao": "BV3Q"
+  "anulado": "23/12/2026"
  },
  "FICHA-2026-0003-TN8C": {
   "tipo": "Extrato da Ficha Funcional",
