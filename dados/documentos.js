@@ -1,5 +1,5 @@
 /* gerado pela Central AVS - documentos e situacao atual do vinculo (sem dados pessoais) */
-window.FAOL_DOCUMENTOS_CONFERIDO = "24/12/2026 00:46";
+window.FAOL_DOCUMENTOS_CONFERIDO = "24/12/2026 01:46";
 window.FAOL_DOCUMENTOS = {
  "FICHA-2026-0001-T66B": {
   "tipo": "Extrato da Ficha Funcional",
