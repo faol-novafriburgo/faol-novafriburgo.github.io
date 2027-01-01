@@ -27,7 +27,13 @@ p{color:var(--cinza);line-height:1.55;margin:10px 0}
 .passos li.feito{color:var(--texto)}
 .passos li.feito .m{border:0;background:var(--turquesa);position:relative}
 .passos li.feito .m:after{content:"";position:absolute;left:7px;top:3px;width:5px;height:10px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.passos li.info{color:var(--texto)}
+.passos li.info .m{border:0;background:var(--borda);position:relative}
+.passos li.info .m:after{content:"";position:absolute;left:8px;top:8px;width:6px;height:6px;border-radius:50%;background:var(--marinho)}
 .fim{font-weight:700;color:var(--marinho)}
+.velho{background:#FFF6D9;border:1px solid #F0D37A;border-radius:10px;padding:12px 14px;margin:16px 0 4px;text-align:left;font-size:14px;color:var(--texto)}
+.velho p{margin:6px 0;color:var(--texto)}
+.velho .botao{margin:8px 0 2px}
 .botao{display:inline-block;background:var(--amarelo);color:var(--marinho2);text-decoration:none;font-weight:700;border-radius:8px;padding:12px 20px;margin:8px 6px 4px;border:0;cursor:pointer;font-size:15px;font-family:inherit}
 .botao.sec{background:#EEF2F8;color:var(--marinho)}
 .aviso{border-top:1px solid var(--borda);margin-top:18px;padding-top:14px;font-size:13px;color:#5B6884}
@@ -42,22 +48,27 @@ p{color:var(--cinza);line-height:1.55;margin:10px 0}
     <h1>Entrando no serviço</h1>
     <ol class="passos" aria-live="polite">
       <li id="p1"><span class="m"></span><span id="p1t">Escala reservada</span></li>
-      <li id="p2"><span class="m"></span><span>Abrindo o AVS Dirigir…</span></li>
-      <li id="p3"><span class="m"></span><span>Carregando o jogo… (cerca de 15 segundos)</span></li>
+      <li id="p2"><span class="m"></span><span id="p2t">Abrindo o AVS Dirigir…</span></li>
+      <li id="p3"><span class="m"></span><span id="p3t">O jogo abre em seguida (cerca de 15 segundos)</span></li>
     </ol>
     <p class="oculto" id="msg-pergunta">Se o navegador perguntar "Abrir AVS Dirigir?", é só confirmar (marque "Sempre permitir" para não perguntar de novo).</p>
-    <p class="oculto fim" id="msg-fim">Pode fechar esta aba. Boa viagem.</p>
+    <p class="oculto fim" id="msg-fim">Quando o jogo abrir, pode fechar esta aba. Boa viagem.</p>
+    <div class="velho oculto" id="msg-velho">
+      <p><strong>O AVS Dirigir mostrou "Este botão de escala não é válido"?</strong></p>
+      <p>Seu programa está desatualizado. Baixe a versão 1.8, instale por cima e clique de novo em "Dirigir" no Discord.</p>
+      <a class="botao" href="../downloads/AVS-Dirigir.exe" download>Baixar o AVS Dirigir 1.8</a>
+    </div>
     <button class="botao sec" id="tentar" type="button">Abrir novamente</button>
-    <p class="aviso">Apareceu <em>Este botão de escala não é válido</em>? Baixe o AVS Dirigir de novo no canal Como entrar, no Discord — a versão atual é a 1.8.</p>
+    <p class="aviso">Só a versão 1.8 do AVS Dirigir entra no serviço. Programa antigo mostra <em>Este botão de escala não é válido</em>: baixe a 1.8 aqui ou no canal Como entrar, no Discord.</p>
   </section>
 
   <section id="instalar" class="oculto">
     <h1>O jogo não foi aberto</h1>
     <p>Caso o navegador tenha solicitado autorização, confirme a abertura do AVS Dirigir.</p>
     <p>Caso o AVS Dirigir ainda não esteja instalado neste computador, realize a instalação uma única vez e selecione "Abrir novamente".</p>
-    <a class="botao" href="../downloads/AVS-Dirigir.exe" download>Baixar o AVS Dirigir</a>
+    <a class="botao" href="../downloads/AVS-Dirigir.exe" download>Baixar o AVS Dirigir 1.8</a>
     <button class="botao sec" id="tentar2" type="button">Abrir novamente</button>
-    <p class="aviso">Apareceu <em>Este botão de escala não é válido</em>? Baixe o AVS Dirigir de novo no canal Como entrar, no Discord — a versão atual é a 1.8.</p>
+    <p class="aviso">Só a versão 1.8 do AVS Dirigir entra no serviço. Programa antigo mostra <em>Este botão de escala não é válido</em>: baixe a 1.8 pelo botão acima.</p>
     <p class="aviso">Orientações completas em <a href="../como-entrar/">Como entrar na AVS</a>.</p>
   </section>
 
@@ -107,7 +118,10 @@ p{color:var(--cinza);line-height:1.55;margin:10px 0}
     timers.forEach(clearTimeout); timers = [];
     mostrar("abrindo");
     document.getElementById("msg-fim").classList.add("oculto");
+    document.getElementById("msg-velho").classList.add("oculto");
     document.getElementById("tentar").classList.remove("oculto");
+    document.getElementById("p2t").textContent = "Abrindo o AVS Dirigir…";
+    document.getElementById("p3t").textContent = "O jogo abre em seguida (cerca de 15 segundos)";
     passo(2);
     window.location.href = "avs://entrar/?d=" + dados;
     timers.push(setTimeout(function () { if (!saiu) document.getElementById("msg-pergunta").classList.remove("oculto"); }, 1200));
@@ -117,10 +131,15 @@ p{color:var(--cinza);line-height:1.55;margin:10px 0}
     if (document.getElementById("abrindo").classList.contains("oculto")) return;
     timers.forEach(clearTimeout); timers = [];
     document.getElementById("msg-pergunta").classList.add("oculto");
-    passo(3);
+    // (01/01/2027, PEDIDO_3012_1420 item 3) a página NÃO sabe se o programa aceitou o botão nem se o jogo abriu:
+    // nada de ✔ nos passos 2 e 3 (antes marcava "feito" sozinho em 15 s, mesmo com o programa antigo recusando).
+    document.getElementById("p1").className = "feito";
+    document.getElementById("p2").className = "info";
+    document.getElementById("p3").className = "info";
+    document.getElementById("p2t").textContent = "O AVS Dirigir foi chamado: ele confere a escala";
+    document.getElementById("p3t").textContent = "O jogo abre fora do navegador (cerca de 15 segundos)";
+    document.getElementById("msg-velho").classList.remove("oculto");
     timers.push(setTimeout(function () {
-      passo(4);
-      document.getElementById("tentar").classList.add("oculto");
       document.getElementById("msg-fim").classList.remove("oculto");
     }, 15000));
   }
