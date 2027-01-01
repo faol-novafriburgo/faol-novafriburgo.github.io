@@ -1,4 +1,4 @@
-/* gerado pela Central AVS em 01/12/2026 07:53 - nao editar a mao */
+/* gerado pela Central AVS em 01/01/2027 00:02 - nao editar a mao */
 window.FAOL_STATUS = {
  "inaugurado": true,
  "servidor": "manutencao",
@@ -6,7 +6,7 @@ window.FAOL_STATUS = {
  "vagas": 16,
  "linhas_rodando": [],
  "quadro_honra": [],
- "quadro_honra_mes": "12/2026",
+ "quadro_honra_mes": "01/2027",
  "ao_vivo": null,
  "transmissoes": {
   "destaques": [],
